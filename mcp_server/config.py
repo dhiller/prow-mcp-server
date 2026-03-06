@@ -4,8 +4,8 @@ import os
 import sys
 
 # Prow and GCS URLs
-PROW_URL = "https://prow.ci.openshift.org"
-GCS_URL = "https://gcsweb-ci.apps.ci.l2s4.p1.openshiftapps.com/gcs/test-platform-results"
+PROW_URL = "https://prow.ci.kubevirt.io"
+GCS_URL = "https://gcsweb.ci.kubevirt.io/gcs/"
 
 # HTTP client configuration
 DEFAULT_TIMEOUT = 30.0

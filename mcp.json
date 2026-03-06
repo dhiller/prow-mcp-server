@@ -4,21 +4,21 @@
       "command": "podman",
       "args": ["run", "-i", "--rm", "localhost/prow-mcp:latest"],
       "env": {
-        "DEFAULT_ORG_REPO": "redhat-developer_rhdh",
-        "DEFAULT_JOB_NAME": "pull-ci-redhat-developer-rhdh-main-e2e-tests"
+        "DEFAULT_ORG_REPO": "kubevirt",
+        "DEFAULT_JOB_NAME": "pull-kubevirt-check-tests-for-flakes"
       }
     },
     "prow-stdio": {
       "command": "uv",
       "args": [
         "run",
-        "/Users/akundu/Desktop/LlamaStack/prow-mcp-server/.venv/bin/python",
-        "/Users/akundu/Desktop/LlamaStack/prow-mcp-server/main.py"
+        "/Users/dhiller/Projects/github.com/redhat-community-ai-tools/prow-mcp-server/.venv/bin/python",
+        "/Users/dhiller/Projects/github.com/redhat-community-ai-tools/prow-mcp-server/main.py"
       ],
       "description": "MCP server for Prow CI/CD integration",
       "env": {
-        "DEFAULT_ORG_REPO": "redhat-developer_rhdh",
-        "DEFAULT_JOB_NAME": "pull-ci-redhat-developer-rhdh-main-e2e-tests"
+        "DEFAULT_ORG_REPO": "kubevirt",
+        "DEFAULT_JOB_NAME": "pull-kubevirt-check-tests-for-flakes"
       }
     },
     "prow-sse": {
@@ -26,8 +26,8 @@
       "description": "MCP server for Prow CI/CD integration with direct SSE",
       "env": {
         "MCP_TRANSPORT": "sse",
-        "DEFAULT_ORG_REPO": "redhat-developer_rhdh",
-        "DEFAULT_JOB_NAME": "pull-ci-redhat-developer-rhdh-main-e2e-tests"
+        "DEFAULT_ORG_REPO": "kubevirt",
+        "DEFAULT_JOB_NAME": "pull-kubevirt-check-tests-for-flakes"
       }
     }
   }
