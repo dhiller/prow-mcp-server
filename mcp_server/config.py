@@ -11,12 +11,15 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 # Prow and GCS URLs
-PROW_URL = "https://prow.ci.openshift.org"
-QE_PROW_URL = "https://qe-private-deck-ci.apps.ci.l2s4.p1.openshiftapps.com"
+PROW_URL = os.environ.get("PROW_MCP_PROW_URL", "https://prow.ci.openshift.org")
+QE_PROW_URL = os.environ.get("PROW_MCP_QE_PROW_URL", "https://qe-private-deck-ci.apps.ci.l2s4.p1.openshiftapps.com")
 GCS_URL = (
-    "https://gcsweb-ci.apps.ci.l2s4.p1.openshiftapps.com/gcs/test-platform-results"
+    os.environ.get("PROW_MCP_GCS_URL", "https://gcsweb-ci.apps.ci.l2s4.p1.openshiftapps.com/gcs/test-platform-results")
 )
-QE_GCS_URL = "https://gcsweb-qe-private-deck-ci.apps.ci.l2s4.p1.openshiftapps.com/gcs/qe-private-deck"
+QE_GCS_URL = os.environ.get("PROW_MCP_QE_GCS_URL", "https://gcsweb-qe-private-deck-ci.apps.ci.l2s4.p1.openshiftapps.com/gcs/qe-private-deck")
+
+# PROW_URL = "https://prow.ci.kubevirt.io"
+# GCS_URL = "https://gcsweb.ci.kubevirt.io/gcs/"
 
 # HTTP client configuration
 DEFAULT_TIMEOUT = 30.0
